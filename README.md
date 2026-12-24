@@ -2,7 +2,7 @@
 
 A 4-bit Arithmetic and Logic Unit with 14 operations and four flags, built up from half adders and prepared for the DE0-Nano FPGA board.
 
-![alu4 block diagram](docs/alu4.png)
+![One adder working out 3 - 5, bit by bit, with its flags](docs/demo.gif)
 
 ## Highlights
 
@@ -41,6 +41,10 @@ In two's complement, `-B = ~B + 1`, so `A - B = A + ~B + 1`. The `~B` goes into 
 | SUB | `A` | `~B` | 1 |
 | INC A | `A` | `0000` | 1 |
 | NEG A | `0000` | `~A` | 1 |
+
+The animation above works through 3 − 5 this way. The complete ALU chooses the adder inputs, the result and the flags from the opcode:
+
+![alu4 block diagram](docs/alu4.png)
 
 The adder is a chain of four full adders, each made from two half adders and an OR gate:
 
