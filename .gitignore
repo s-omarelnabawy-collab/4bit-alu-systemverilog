@@ -1,0 +1,12 @@
+work/
+transcript
+*.wlf
+*.mpf
+*.mti
+vsim_stacktrace.vstf
+db/
+incremental_db/
+output_files/
+simulation/
+*.qws
+*.bak
